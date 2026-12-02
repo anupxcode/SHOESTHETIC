@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body { @apply bg-mist font-sans text-ink antialiased; }
+}
+
+@layer components {
+  .eyebrow { @apply font-display text-[11px] uppercase tracking-[0.3em] text-brand-deep; }
+  .btn-primary { @apply inline-flex items-center justify-center gap-2 bg-brand-deep px-6 py-4 text-xs font-semibold uppercase tracking-[0.18em] text-white transition hover:bg-brand disabled:cursor-not-allowed disabled:bg-steel; }
+  .btn-outline { @apply inline-flex items-center justify-center border border-ink px-6 py-4 text-xs font-semibold uppercase tracking-[0.18em] transition hover:bg-ink hover:text-white; }
+}
+
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+.animate-marquee { animation: marquee 30s linear infinite; }
